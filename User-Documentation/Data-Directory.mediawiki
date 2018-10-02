@@ -47,7 +47,7 @@ By default OBSR will put its data here:
 
 ===Files===
 
-An overview of these is in [https://github.com/obsr-project/obsr/blob/master/doc/files.md files.md] in the OBSR Core documentation.
+An overview of these is in [https://github.com/observernet/obsr/blob/master/doc/files.md files.md] in the OBSR Core documentation.
 
 * .lock
 ** OBSR data directory lock file

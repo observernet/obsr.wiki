@@ -320,7 +320,7 @@ Note: if running OBSR in testnet mode, the sub-folder "testnet4" will be appende
 
 ==Sample Obsr.conf==
 
-See https://github.com/obsr-project/obsr/blob/master/contrib/debian/examples/obsr.conf for an up-to-date sample.
+See https://github.com/observernet/obsr/blob/master/contrib/debian/examples/obsr.conf for an up-to-date sample.
 
 ==Platforms==
 ===Windows===
