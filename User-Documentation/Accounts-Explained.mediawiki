@@ -91,4 +91,4 @@ This section describes how typical web site code running on a web server uses th
 
 ==See Also==
 
-* [[Original Bitcoin client/API_Calls_list|API_Calls_list]]
+* [[API-Reference-JSON-RPC|Original Bitcoin client/API_Calls_list]]
