@@ -7,4 +7,4 @@
 [[Facebook|https://www.facebook.com/Observer-Foundation-172553103444990/]]
 [[Developer Contact|dev@obsr.org]]
 
-[[Fork it and send a pull request.|https://github.com/observernet/obsr.wiki]]
+[[Fork it and send a pull request.|https://github.com/observernet/obsr.wiki.git]]
