@@ -53,6 +53,8 @@ The wallet will then shutdown and will require a restart
 
 save this file in a safe place, example of multiple USB sticks that you can then store in secure location. ie safe.
 
+***
+
 ### 3. How to restore your wallet.dat from a backup
 
 There are many reasons why you may need to restore the wallet.dat from back up, ie. loss of the PC, loss of data due to hardware failure, accidental deletion of the data folder and the very rare possibility the wallet.dat may become corrupted.
