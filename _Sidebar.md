@@ -9,9 +9,10 @@
 :kr:  
 :cn:
 4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
-5. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
-6. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
-7. [License](https://github.com/observernet/obsr/wiki/License)
+5. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed)
+6. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
+7. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
+8. [License](https://github.com/observernet/obsr/wiki/License)
 
 ### Advanced users
 1. [List of API calls](https://github.com/observernet/obsr/wiki/API-Calls-List)
