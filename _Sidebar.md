@@ -2,6 +2,7 @@
 
 ### Introduction
 1. [OBSR initial setup](https://github.com/observernet/obsr/wiki/Running-OBSR)
+   :kr: :cn:
 2. [OBSR wallet back and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)
 3. [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)
 4. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
