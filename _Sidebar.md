@@ -8,9 +8,10 @@
 3. [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
 :kr:  
 :cn:
-4. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
-5. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
-6. [License](https://github.com/observernet/obsr/wiki/License)
+4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
+5. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
+6. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
+7. [License](https://github.com/observernet/obsr/wiki/License)
 
 ### Advanced users
 1. [List of API calls](https://github.com/observernet/obsr/wiki/API-Calls-List)
