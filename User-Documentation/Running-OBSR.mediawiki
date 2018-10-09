@@ -1,4 +1,4 @@
-There are two variations of the OBSR program available; one with a graphical user interface (usually referred to as just OBSR), and a 'headless' version (called [[obsrd]]). They are completely compatible with each other, and take the same command-line arguments, read the same configuration file, and read and write the same data files. You can run one copy of either OBSR or obsrd on your system at a time (if you accidently try to launch another, the copy will let you know that OBSR or obsrd is already running and will exit).
+There are two variations of the OBSR program available; one with a graphical user interface (usually referred to as just OBSR QT wallet), and a 'headless' version (called obsrd, "d" meaning daemon). They are completely compatible with each other, and take the same command-line arguments, read the same configuration file, and read and write the same data files. You can run one copy of either OBSR or obsrd on your system at a time (if you accidently try to launch another, the copy will let you know that OBSR or obsrd is already running and will exit).
 
 __TOC__
 
