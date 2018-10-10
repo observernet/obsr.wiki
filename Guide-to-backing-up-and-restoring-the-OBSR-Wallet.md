@@ -41,7 +41,7 @@ The OBSR wallet has an auto backup function that backups the wallet.dat file in 
 
 #### i. Encrypt the wallet.dat file
 
-When you run the wallet for the first time its advisable to encrypt your wallet.dat to ensure all subsequent backups will be encrypted. A secure password will prevent authorized access to your OBSR coins. Ensure you securely stored your password.
+When you run the wallet for the first time its advisable to encrypt your wallet.dat to ensure all subsequent backups will be encrypted. A secure password will prevent unauthorized access to your OBSR coins. Ensure you securely stored your password.
 
 `Settings > Encrypt Wallet > Enter a secure password`
 
