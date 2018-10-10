@@ -4,9 +4,9 @@ __TOC__
 
 ==Linux Quickstart==
 
-The simplest way to start from scratch with the command line client, automatically syncing blockchain and creating a wallet, is to just run this command (without arguments) from the directory containing your obsrd binary:
+The simplest way to start from scratch with the command line client, automatically syncing blockchain and creating a wallet, is to just run this command from the directory containing your `obsrd` binary:
 
-  ./obsrd
+  ./obsrd -daemon
 
 To run with the standard GUI interface:
 
