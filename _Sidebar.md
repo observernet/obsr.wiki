@@ -8,6 +8,7 @@
 3. [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
 :kr:  
 :cn:
+### Zerocoin zOBSR
 4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
 5. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.)
 6. [Detailed Wallet Guide](https://github.com/observernet/obsr/wiki/Running-OBSR)
