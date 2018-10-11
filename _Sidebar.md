@@ -1,7 +1,7 @@
 [Home](https://github.com/observernet/obsr/wiki)
 
 ### Introduction
-1. [OBSR initial setup](https://github.com/observernet/obsr/wiki/Running-OBSR)
+1. [Important Quick Start Guide!]
 2. [Wallet backup and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
 :kr:  
 :cn:
@@ -10,9 +10,10 @@
 :cn:
 4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
 5. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.)
-6. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
-7. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
-8. [License](https://github.com/observernet/obsr/wiki/License)
+6. [Detailed Wallet Guide](https://github.com/observernet/obsr/wiki/Running-OBSR)
+7. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
+8. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
+9. [License](https://github.com/observernet/obsr/wiki/License)
 
 ### Advanced users
 1. [List of API calls](https://github.com/observernet/obsr/wiki/API-Calls-List)
