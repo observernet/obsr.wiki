@@ -8,15 +8,15 @@
 3. [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
 :kr:  
 :cn:
-9. [License](https://github.com/observernet/obsr/wiki/License)
+4. [License](https://github.com/observernet/obsr/wiki/License)
 ### zOBSR (zerocoin) guides
 1. [What is zOBSR? How do I mint it?](https://github.com/observernet/obsr/wiki/What-is-zOBSR-%3F-How-do-i-mint-it)
-4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
-5. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.)
+2. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
+3. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.)
 ### Detailed wallet guides
-6. [OBSR wallet command-line options](https://github.com/observernet/obsr/wiki/Running-OBSR)
-7. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
-8. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
+1. [OBSR wallet command-line options](https://github.com/observernet/obsr/wiki/Running-OBSR)
+2. [Wallet accounts explained](https://github.com/observernet/obsr/wiki/Accounts-Explained)
+3. [Data directory explained](https://github.com/observernet/obsr/wiki/Data-Directory)
 ### Advanced users
 1. [List of API calls](https://github.com/observernet/obsr/wiki/API-Calls-List)
 2. [JSON-RPC reference](https://github.com/observernet/obsr/wiki/API-Reference-JSON-RPC)
