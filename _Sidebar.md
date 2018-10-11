@@ -10,7 +10,7 @@
 :cn:
 9. [License](https://github.com/observernet/obsr/wiki/License)
 ### zOBSR (zerocoin) guides
-1. [Introducing zOBSR]
+1. [What is zOBSR? How do I mint it?](https://github.com/observernet/obsr/wiki/What-is-zOBSR-%3F-How-do-i-mint-it)
 4. [Spending zOBSR](https://github.com/observernet/obsr/wiki/How-to-convert-(Zerocoin)-zOBSR-to-OBSR-in-QT-wallet)
 5. [Backing up and restoring zOBSR seed](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.)
 ### Detailed wallet guides
