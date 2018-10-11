@@ -10,11 +10,7 @@ Zerocoin thus offers full anonymity by providing an integrated mixing service, s
 
 You can see this from the `Privacy` tab in the wallet.
 
-The visible layer of OBSR can be transferred to the Private 'pool' by Minting Zerocoin manually using the 'Mint Zerocoin' button or commands from the console. After inputting an amount to mint and clicking the Mint Zerocoin button, the wallet will ask for your passphrase, (if not already unlocked for internal wallet functions) and then after some computational time the zOBSR will need to confirm, then will be made available in your local supply.
-
-#### IMPORTANT
-
-Any zOBSR you own is stored within the wallet.dat file, as with your regular OBSR coins. Refer to [this guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) for detailed instructions. With zOBSR V2 the private keys can be backed up, more info on this process can be found [here](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.).
+[![Image from Gyazo](https://i.gyazo.com/45a8ad2e4899c037d9fa4a03b5b47f95.png)](https://gyazo.com/45a8ad2e4899c037d9fa4a03b5b47f95)
 
 ***
 
@@ -30,4 +26,8 @@ From the QT GUI wallet, open the Privacy tab, enter the amount of OBSR you would
 
 #### Do I have to take part in the Zerocoin minting and network operations?
 
-Taking part is not mandatory - you can turn off Zerocoin in the settings via the GUI wallet. However taking part by minting as a collective will improve the liquidity of the zOBSR cool and effectiveness of the anonymity function. 
+Taking part is not mandatory - you can turn off Zerocoin in the settings via the GUI wallet. However taking part by minting as a collective will improve the liquidity of the zOBSR pool and effectiveness of the anonymity function. 
+
+#### IMPORTANT
+
+Any zOBSR you own is stored within the wallet.dat file, as with your regular OBSR coins. Refer to [this guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) for detailed instructions. With zOBSR V2 the private keys can be backed up, more info on this process can be found [here](https://github.com/observernet/obsr/wiki/Backing-up-and-restoring-from-a-zOBSR-(zerocoin)-seed.).
