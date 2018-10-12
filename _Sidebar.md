@@ -1,7 +1,7 @@
 [Home](https://github.com/observernet/obsr/wiki)
 
 ### Introduction
-1. [Important Quick Start Guide!]
+1. [Important Quick Start Guide!](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)
 2. [Wallet backup and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
 :kr:  
 :cn:
