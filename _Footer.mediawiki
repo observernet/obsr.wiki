@@ -5,6 +5,6 @@
 [[Twitter|https://twitter.com/observerfounda1]]
 [[Kakao|https://open.kakao.com/o/gPsdW8T]]
 [[Facebook|https://www.facebook.com/Observer-Foundation-172553103444990/]]
-[[Developer Contact|dev@obsr.org]]
+Developer Contact - dev@obsr.org
 
 [[Fork it and send a pull request.|https://github.com/observernet/obsr.wiki.git]]
