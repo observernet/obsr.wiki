@@ -2,10 +2,10 @@
 
 ### Introduction
 1. [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)
-2. [Wallet backup and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
-:kr:  
+2. :uk: [Wallet backup and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
+:kr: 
 :cn:
-3. [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
+3. :uk: [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
 :kr:  
 :cn:
 4. [License](https://github.com/observernet/obsr/wiki/License)
