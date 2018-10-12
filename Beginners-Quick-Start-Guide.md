@@ -41,3 +41,13 @@
    > [![Image from Gyazo](https://i.gyazo.com/a31a7498a3f33f9a97f9bba8c347e26f.png)](https://gyazo.com/a31a7498a3f33f9a97f9bba8c347e26f)
 
    **Also consider turning on zOBSR automint which was disabled in step 5 to assist the zerocoin layer of the network.**
+
+***
+
+### IMPORTANT LINKS
+
+[**Github Bug Reporting**](https://github.com/observernet/obsr/issues)  
+[**OBSR Official Telegram**](https://t.me/observer_official) - Admins will have the Admin tag in their message. Beware of impostors. Admins will NEVER message you to request coins, private keys or wallet.dat files
+
+
+
