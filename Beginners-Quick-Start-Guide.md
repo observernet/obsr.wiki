@@ -48,7 +48,7 @@
 
 [**Github Bug Reporting**](https://github.com/observernet/obsr/issues)  
 [**OBSR Official Telegram**](https://t.me/observer_official) - Admins will have the Admin tag in their message. Beware of impostors. Admins will NEVER message you to request coins, private keys or wallet.dat files.  
-Developer official email : dev@obsr.org
+**Developer official email : dev@obsr.org**
 
 
 
