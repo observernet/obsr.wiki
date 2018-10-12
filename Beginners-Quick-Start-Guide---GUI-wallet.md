@@ -14,6 +14,6 @@
 
    [![Image from Gyazo](https://i.gyazo.com/c173db0ee753a0568b2c291f6b14f1cf.png)](https://gyazo.com/c173db0ee753a0568b2c291f6b14f1cf)
 
-> Consider re-enabling zOBSR autominting once you have finished setting up your masternodes. This would help support the anonymity protocol and provide better liquidity to the zOBSR pool.
+> Consider re-enabling zOBSR autominting once you have finished setting up your masternodes. This would help support the anonymity protocol and provide better liquidity to the zOBSR pool. You will be able to 
 
 ***
