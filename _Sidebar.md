@@ -3,7 +3,7 @@
 ### Introduction
 1. [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)
 2. :uk: [Wallet backup and restore guide](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
-:kr: [hi](https://github.com/observernet/obsr/wiki/OBSR-%EC%A7%80%EA%B0%91-%EB%B0%B1%EC%97%85-%EB%B0%8F-%EB%B3%B5%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)
+:kr: [OBSR 데이터 디렉토리 찾기](https://github.com/observernet/obsr/wiki/OBSR-%EC%A7%80%EA%B0%91-%EB%B0%B1%EC%97%85-%EB%B0%8F-%EB%B3%B5%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)  
 :cn:
 3. :uk: [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
 :kr:  
