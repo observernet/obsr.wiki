@@ -1,14 +1,12 @@
 [Home](https://github.com/observernet/obsr/wiki)
 
 ### Introduction
-1. :uk: [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)
+1. :uk: [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)  
 :kr: [**초보자를 위한 간단한 시작 안내**](https://github.com/observernet/obsr/wiki/%EC%B4%88%EB%B3%B4%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B0%84%EB%8B%A8%ED%95%9C-%EC%8B%9C%EC%9E%91-%EC%95%88%EB%82%B4)
 2. :uk: [**Wallet backup and restore guide**](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
 :kr: [**OBSR 데이터 디렉토리 찾기**](https://github.com/observernet/obsr/wiki/OBSR-%EC%A7%80%EA%B0%91-%EB%B0%B1%EC%97%85-%EB%B0%8F-%EB%B3%B5%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)  
-:cn:
 3. :uk: [**Masternode setup guide**](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
-:kr: [**마스터노드 세팅하기**](https://github.com/observernet/obsr/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%EB%85%B8%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)  
-:cn:
+:kr: [**마스터노드 세팅하기**](https://github.com/observernet/obsr/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%EB%85%B8%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 4. [License](https://github.com/observernet/obsr/wiki/License)
 ### zOBSR (zerocoin) guides
 1. [What is zOBSR? How do I mint it?](https://github.com/observernet/obsr/wiki/What-is-zOBSR-%3F-How-do-i-mint-it)
