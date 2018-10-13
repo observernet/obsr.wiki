@@ -12,11 +12,11 @@
 
 2. Unzip or install the OBSR-QT application and run it.  
 
-3. Encrypt your wallet by going to: **`Settings > Encrypt Wallet > Choose and the same secure password twice > Keep the password securely.** The wallet will shutdown and you will need restart it.
+3. Encrypt your wallet by going to: **`Settings > Encrypt Wallet > Choose and the same secure password twice > Keep the password securely.`** The wallet will shutdown and you will need restart it.
 
    > [![Image from Gyazo](https://i.gyazo.com/b94a0858a630ea992b8dff8898af4fb3.png)](https://gyazo.com/b94a0858a630ea992b8dff8898af4fb3)  
 
-4. Back up your `wallet.dat` file by going to: `File > Backup Wallet > Save the backup in any file name of your choosing and preferable on multiple external drives.`  
+4. Back up your `wallet.dat` file by going to: **`File > Backup Wallet > Save the backup in any file name of your choosing and preferable on multiple external drives.`**  
 
    > [![Image from Gyazo](https://i.gyazo.com/b267430dc788570807084bd00fb83fc5.png)](https://gyazo.com/b267430dc788570807084bd00fb83fc5)  
 
