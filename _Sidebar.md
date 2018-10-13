@@ -5,8 +5,8 @@
 2. :uk: [**Wallet backup and restore guide**](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet)  
 :kr: [**OBSR 데이터 디렉토리 찾기**](https://github.com/observernet/obsr/wiki/OBSR-%EC%A7%80%EA%B0%91-%EB%B0%B1%EC%97%85-%EB%B0%8F-%EB%B3%B5%EA%B5%AC-%EA%B0%80%EC%9D%B4%EB%93%9C)  
 :cn:
-3. :uk: [Masternode setup guide](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
-:kr: (https://github.com/observernet/obsr/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%EB%85%B8%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
+3. :uk: [**Masternode setup guide**](https://github.com/observernet/obsr/wiki/Setting-up-a-masternode)  
+:kr: [**마스터노드 세팅하기**](https://github.com/observernet/obsr/wiki/%EB%A7%88%EC%8A%A4%ED%84%B0%EB%85%B8%EB%93%9C-%EC%84%B8%ED%8C%85%ED%95%98%EA%B8%B0)
 :cn:
 4. [License](https://github.com/observernet/obsr/wiki/License)
 ### zOBSR (zerocoin) guides
