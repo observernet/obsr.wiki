@@ -28,7 +28,7 @@ Setting up a masternode
 ### Step 1: Turn off zeromint in your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Backup-&-restore#data-directory) and edit obsr.conf
+2.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) and edit obsr.conf
 3.  Add the following line, save and start your wallet again:
 
 ```
@@ -75,7 +75,7 @@ masternode outputs
 ### Step 6: Configure the masternode on your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory](https://github.com/obsr/obsrwiki/Backup-&-restore#data-directory) and add the following line to masternode.conf:
+2.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) and add the following line to masternode.conf:
 
 ```
 <Name of your masternode> <IP address of your remote wallet>:9567 <The privkey from Step 2> <The txhash from Step 5> <The outputidx from Step 5>
@@ -121,7 +121,7 @@ vi. Stop the wallet after it initialises
 
 ### Step 8: Configure the masternode on your remote wallet
 
-1.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Backup-&-restore#data-directory) and edit obsr.conf
+1.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) and edit obsr.conf
 
 ```
 nano .obsr/obsr.conf
@@ -220,7 +220,7 @@ Stop running a masternode
 ### Step 2: Remove the masternode configuration from your local wallet
 
 1.  Shutdown your wallet
-2.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Backup-&-restore#data-directory) and remove the line that was created in
+2.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) and remove the line that was created in
 Step 6 from your masternode.conf
 3.  Start your wallet again
 4.  Your 1,000,000 OBSR will now be unlocked
