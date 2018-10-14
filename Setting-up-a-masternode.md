@@ -120,7 +120,7 @@ vi. Stop the wallet after it initialises
 
 ### Step 8: Configure the masternode on your remote wallet
 
-1.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Guide-to-backing-up-and-restoring-the-OBSR-Wallet) and edit obsr.conf
+1.  Edit obsr.conf
 
 ```
 nano .obsr/obsr.conf
