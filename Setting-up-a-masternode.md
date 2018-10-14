@@ -155,18 +155,18 @@ It is important you follow the steps in the exact order.
 
 1.  Start the local QT wallet
 2.  Start the remote wallet
-```
-cd obsr-1.0.0/bin (if you are not in this directory)
-./obsrd
-```
+    ```
+    cd obsr-1.0.0/bin (if you are not in this directory)
+    ./obsrd
+    ```
 3.  Type the following command in the **local QT wallet** debug console (omit the <>):
 
     ```
-walletpassphrase <Wallet Password> 9999 
+    walletpassphrase <Wallet Password> 9999 
     startmasternode alias false <Name of your masternode>
     ```
 
-    The following should appear:
+4. The following should appear:
 
     ```
     “overall” : “Successfully started 1 masternodes, failed to start 0, total 1”,
