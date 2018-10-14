@@ -91,8 +91,7 @@ masternode01 139.14.135.195:9567 8SbuAvD7iCYh6xFK9fE9rnXB8jxRAuz8vdTsmEH8hUiuMm1
 
 ### Step 7: Install OBSR client on your remote wallet
 
-1.  Install the latest version of the OBSR wallet onto your Ubuntu VPS by
-running the following commands:
+1.  Once you have access your vps via a ssh client (ie. Putty), install the latest version of the OBSR wallet onto your Ubuntu VPS by running the following commands:
 
 i. Go to your home directory
 ```
