@@ -178,7 +178,13 @@ It is important you follow the steps in the exact order.
     }
     ```
 
-5.  Start the masternode on your **remote wallet**:
+5.  Check that the **remove wallet** is fully synced and compare the block height with the [**block explorer**](https://explorer.obsr.org). If it is not synced, please wait until it is.
+
+   ```
+   ./obsr-cli getblockcount
+   ```
+  
+6.  Start the masternode on your **remote wallet**:
 
     ```
     ./obsr-cli startmasternode local false
@@ -186,7 +192,7 @@ It is important you follow the steps in the exact order.
 
     A message “masternode successfully started” should appear
 
-6.  Use the following command on your **remote wallet** to check status:
+7.  Use the following command on your **remote wallet** to check status:
 
     ```
     ./obsr-cli masternode status
