@@ -55,7 +55,7 @@ masternode genkey
 getaccountaddress YourMasternodeName (e.g. masternode01)
 ```
 
-*Write the response down somewhere safe.*
+*Copy and paste the response somewhere you can refer to.*
 
 ### Step 4: Send 1,000,000 OBSR to the masternode address from your local wallet
 
@@ -70,7 +70,7 @@ Still in the local wallet, send exactly 1,000,000 OBSR to the masternode address
 masternode outputs
 ```
 
-*Write the response down somewhere safe.*
+*Copy and paste the response somewhere you can refer to.*
 
 ### Step 6: Configure the masternode on your local wallet
 
@@ -94,25 +94,39 @@ masternode01 139.14.135.195:9567 8SbuAvD7iCYh6xFK9fE9rnXB8jxRAuz8vdTsmEH8hUiuMm1
 1.  Install the latest version of the OBSR wallet onto your Ubuntu VPS by
 running the following commands:
 
+i. Go to your home directory
 ```
-# Go to your home directory
 cd ~
-# Download the latest version from the OBSR GitHub repository (update this to
-# the latest version)
+```
+ii. Download the latest version from the OBSR GitHub repository (update this to the latest version)
+```
 wget https://github.com/observernet/obsr/releases/download/v1.0.0/obsr-1.0.0-x86_64-linux-gnu.tar.gz
-# Unzip and extract 
+```
+iii. Unzip and extract
+```
 tar -zxvf obsr-1.0.0-x86_64-linux-gnu.tar.gz
-# Go to your OBSR bin directory
+```
+iv. Go to your OBSR bin directory
+```
 cd obsr-1.0.0/bin
-# Note: If this is the first time running the wallet in the VPS, you’ll need to  to start the wallet 
+```
+v. Note: If this is the first time running the wallet in the VPS, you’ll need to  to start the wallet
+``` 
 ./obsrd &
-# Stop the wallet after it initialises
+```
+vi. Stop the wallet after it initialises
+```
 ./obsr-cli stop
 ```
 
 ### Step 8: Configure the masternode on your remote wallet
 
 1.  Go to your [data directory](https://github.com/observernet/obsr/wiki/Backup-&-restore#data-directory) and edit obsr.conf
+
+```
+nano .obsr/obsr.conf
+```
+
 2.  Add the following lines:
 
 ```
@@ -130,6 +144,9 @@ bind=(The public IP of your remote wallet)
 masternodeaddr=(The public IP of your remote wallet):9567
 masternodeprivkey=(The privkey from Step 2)
 ```
+```
+Press CTRL-X to exit the editor then Y to save
+```
 
 Make sure to replace rpcuser and rpcpassword with your own.
 
@@ -137,11 +154,16 @@ Make sure to replace rpcuser and rpcpassword with your own.
 
 It is important you follow the steps in the exact order.
 
-1.  Start the local wallet
+1.  Start the local QT wallet
 2.  Start the remote wallet
-3.  Type the following command in the **local wallet** debug console:
+```
+cd obsr-1.0.0/bin 
+./obsrd
+```
+3.  Type the following command in the **local QT wallet** debug console (omit the <>):
 
     ```
+walletpassphrase <Wallet Password> 9999
     startmasternode alias false <Name of your masternode>
     ```
 
