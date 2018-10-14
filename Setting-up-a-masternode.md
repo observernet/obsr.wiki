@@ -180,9 +180,9 @@ It is important you follow the steps in the exact order.
 
 5.  Check that the **remove wallet** is fully synced and compare the block height with the [**block explorer**](https://explorer.obsr.org). If it is not synced, please wait until it is.
 
-   ```
-   ./obsr-cli getblockcount
-   ```
+    ```
+    ./obsr-cli getblockcount
+    ```
   
 6.  Start the masternode on your **remote wallet**:
 
