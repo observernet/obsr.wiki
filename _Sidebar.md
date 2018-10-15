@@ -1,4 +1,5 @@
-[**ERC20 to mainnet swap guide**](https://github.com/observernet/obsr/wiki/ERC-20-to-mainnet-swap)
+:uk: [**ERC20 to mainnet swap guide**](https://github.com/observernet/obsr/wiki/ERC-20-to-mainnet-swap)
+:kr: [
 
 ### Introduction
 1. :uk: [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)  
