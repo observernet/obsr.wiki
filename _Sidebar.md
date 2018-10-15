@@ -1,5 +1,5 @@
 :uk: [**ERC20 to mainnet swap guide**](https://github.com/observernet/obsr/wiki/ERC-20-to-mainnet-swap)  
-:kr: [ERC20을 메인넷으로 스왑하기](https://github.com/observernet/obsr/wiki/ERC20%EC%9D%84-%EB%A9%94%EC%9D%B8%EB%84%B7%EC%9C%BC%EB%A1%9C-%EC%8A%A4%EC%99%91%ED%95%98%EA%B8%B0)
+:kr: [**ERC20을 메인넷으로 스왑하기**](https://github.com/observernet/obsr/wiki/ERC20%EC%9D%84-%EB%A9%94%EC%9D%B8%EB%84%B7%EC%9C%BC%EB%A1%9C-%EC%8A%A4%EC%99%91%ED%95%98%EA%B8%B0)
 
 ### Introduction
 1. :uk: [**Important Quick Start Guide!**](https://github.com/observernet/obsr/wiki/Beginners-Quick-Start-Guide)  
