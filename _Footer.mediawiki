@@ -1,10 +1,14 @@
 === Want to contribute to this Wiki or in general to the project? ===
 
-[[Website|http://obsr.org]]
-[[Telegram|https://t.me/observer_official]]
-[[Twitter|https://twitter.com/observerfounda1]]
-[[Kakao|https://open.kakao.com/o/gPsdW8T]]
-[[Facebook|https://www.facebook.com/Observer-Foundation-172553103444990/]]
+[[Website|http://obsr.org]] |
+[[Telegram|https://t.me/observer_official]] |
+[[Twitter|https://twitter.com/observerfounda1]] |
+[[Kakao|https://open.kakao.com/o/gPsdW8T]] |
+[[Facebook|https://www.facebook.com/Observer-Foundation-172553103444990/]] |
+[[Gitter|https://gitter.im/observerChannel/Lobby]] |
+[[Gitter Developer talk (requires github account)|https://gitter.im/observerChannel/developers]]
+
 Developer Contact - dev@obsr.org
+
 
 [[Fork it and send a pull request.|https://github.com/observernet/obsr.wiki.git]]
